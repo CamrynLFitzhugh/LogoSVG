@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="50mm"
+   height="50mm"
+   viewBox="0 0 50 50"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (ebf0e940, 2025-05-08)"
+   inkscape:export-filename="email_logo_contraforme.svg"
+   inkscape:export-xdpi="25.6"
+   inkscape:export-ydpi="25.6"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:zoom="1.2494894"
+     inkscape:cx="125.25116"
+     inkscape:cy="199.2814"
+     inkscape:window-width="1360"
+     inkscape:window-height="815"
+     inkscape:window-x="0"
+     inkscape:window-y="25"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1"
+     inkscape:export-bgcolor="#ffffff00">
+    <inkscape:page
+       x="0"
+       y="0"
+       width="50"
+       height="50"
+       id="page3"
+       margin="0"
+       bleed="0" />
+  </sodipodi:namedview>
+  <defs
+     id="defs1">
+    <color-profile
+       name="SMPTE-RP-431-2-2007-DCI-P3"
+       xlink:href="file:///System/Library/ColorSync/Profiles/DCI(P3)%20RGB.icc"
+       id="color-profile1" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <g
+       id="g1"
+       transform="translate(1.2869947,0.95504273)"
+       style="display:inline">
+      <rect
+         style="display:inline;fill:#ffffff;stroke:#ffffff;stroke-width:3.6448"
+         id="rect1"
+         width="45.906956"
+         height="46.201225"
+         x="0.68842965"
+         y="1.0338072" />
+      <text
+         xml:space="preserve"
+         style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.1784px;font-family:'Lexend Exa';-inkscape-font-specification:'Lexend Exa, @wght=500';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 500;text-align:start;letter-spacing:0.294996px;writing-mode:lr-tb;direction:ltr;text-anchor:start;display:inline;fill:#000000;fill-opacity:1;fill-rule:nonzero;stroke:#000000;stroke-width:0;stroke-dasharray:none;stroke-opacity:1"
+         x="7.3509746"
+         y="42.214355"
+         id="text11"><tspan
+           sodipodi:role="line"
+           id="tspan11"
+           style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:3.1784px;font-family:'Lexend Exa';-inkscape-font-specification:'Lexend Exa, @wght=300';font-variant-ligatures:normal;font-variant-caps:normal;font-variant-numeric:normal;font-variant-east-asian:normal;font-variation-settings:'wght' 300;stroke-width:0"
+           x="7.3509746"
+           y="42.214355">CONTRA FORME</tspan></text>
+      <path
+         style="font-size:88.1944px;font-family:'Cal Sans';-inkscape-font-specification:'Cal Sans, Normal';letter-spacing:1.30969px;display:inline;fill-rule:evenodd;stroke:#000000;stroke-width:1.53748"
+         d="m 19.999274,26.118371 q -2.062052,0.471675 -4.002622,0.136626 -1.914133,-0.34111 -3.538325,-1.360574 Q 10.860572,23.868907 9.7272797,22.319858 8.6143754,20.738316 8.1608353,18.755578 7.7073027,16.772834 7.9955281,14.8708 8.3101945,12.962708 9.2767912,11.350616 10.269814,9.7324734 11.871743,8.5870839 q 1.59588,-1.171825 3.73724,-1.6616481 2.273545,-0.5200611 4.049447,-0.1751572 1.802347,0.3388577 3.383505,1.5350844 l -2.097151,2.872219 q -2.064625,-1.3638342 -4.549656,-0.795397 -1.771249,0.405179 -2.899573,1.553497 -1.101876,1.142287 -1.495158,2.706697 -0.393287,1.564412 -0.0063,3.256354 0.387033,1.691934 1.421313,2.929798 1.028242,1.211424 2.543582,1.755032 1.509298,0.517168 3.333413,0.09991 1.348265,-0.30841 2.27649,-0.993673 0.928223,-0.685263 1.542148,-1.771568 l 3.222638,1.683164 q -0.767193,1.510836 -2.344936,2.761972 -1.557344,1.218653 -3.989506,1.775001 z"
+         id="text3" />
+      <path
+         style="display:inline;fill:none;fill-rule:evenodd;stroke:#ffffff;stroke-width:2.18461;stroke-dasharray:none"
+         d="m 23.50057,36.945753 0.286602,-21.071462 16.39429,0.155318"
+         id="path9" />
+      <g
+         id="path6"
+         transform="matrix(0.31661077,0,0,0.31661077,-29.379308,-74.314543)"
+         style="display:inline">
+        <path
+           style="font-size:88.1944px;font-family:'Cal Sans';-inkscape-font-specification:'Cal Sans, Normal';letter-spacing:1.30969px;baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+           d="m 170.03229,348.393 0.70154,-61.73209 46.85165,0.41191 -0.12628,11.11178 -34.50522,-0.2716 -0.16436,14.46295 23.45819,0.26658 -0.12427,10.9354 -23.4582,-0.26659 -0.28663,25.22197 z"
+           id="path7" />
+        <path
+           style="font-size:88.1944px;font-family:'Cal Sans';-inkscape-font-specification:'Cal Sans, Normal';letter-spacing:1.30969px;baseline-shift:baseline;display:inline;overflow:visible;vector-effect:none;fill-rule:evenodd;enable-background:accumulate;stop-color:#000000;stop-opacity:1"
+           d="m 168.26172,284.13867 -0.75781,66.72656 17.3457,0.19727 0.28711,-25.22266 23.45898,0.26563 0.17969,-15.9336 -23.45703,-0.26562 0.10742,-9.47461 34.50586,0.27344 0.18164,-16.10938 z m 4.94336,5.04492 41.85156,0.36719 -0.0684,6.11524 -34.50586,-0.27344 -0.2207,19.45508 23.45703,0.26562 -0.0664,5.93555 -23.45898,-0.26563 -0.28516,25.22071 -7.34765,-0.082 z"
+           id="path8" />
+      </g>
+    </g>
+  </g>
+</svg>
